@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Broth & Thread — Home</title>
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+  <div class="site">
+    <header class="header">
+      <a class="brand" href="index.html">
+        <div class="logo">BT</div>
+        <div>
+          <h1>Broth & Thread</h1>
+          <div style="font-size:.85rem;color:var(--muted)">ramen, miso, and late-night noodle stories</div>
+        </div>
+      </a>
+
+      <nav>
+        <a href="about.html" style="text-decoration:none;color:var(--muted);margin-right:12px">About</a>
+        <a class="cta" href="#subscribe">Subscribe</a>
+      </nav>
+    </header>
+
+    <div class="hero">
+      <div class="hero-card hero-intro">
+        <div style="color:var(--muted);font-weight:600">Featured</div>
+        <h2>How I learned to make store-bought ramen taste like the best bowl in town</h2>
+        <p>Short, honest guide plus a miso-sesame trick I still use. No fancy gear — just smart choices and good broth.</p>
+        <div style="margin-top:.8rem">
+          <a href="post.html" class="cta-btn" style="background:var(--accent-2);">Read the guide</a>
+        </div>
+      </div>
+
+      <aside class="sidebar">
+        <div class="card">
+          <div style="font-weight:700">About the author</div>
+          <div style="height:8px"></div>
+          <div style="display:flex;gap:.8rem;align-items:center">
+            <img src="assets/images/author.jpg" alt="author" style="width:56px;height:56px;border-radius:8px;object-fit:cover">
+            <div>
+              <div style="font-weight:700">N. Watanabe</div>
+              <div class="subtle">I write about bowls, ramen prep, and places you can actually get to. I like garlic oil and slow-brewed stock.</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="card">
+          <div style="font-weight:700;margin-bottom:.6rem">Tags</div>
+          <div style="display:flex;flex-wrap:wrap;gap:.5rem">
+            <span class="tag">ramen</span>
+            <span class="tag">recipes</span>
+            <span class="tag">reviews</span>
+            <span class="tag">broth</span>
+          </div>
+        </div>
+
+        <div class="card" id="subscribe">
+          <div style="font-weight:700;margin-bottom:.5rem">Newsletter</div>
+          <div class="subtle" style="margin-bottom:.6rem">Monthly bowl notes — no spam, just recipes & shop recs.</div>
+          <form action="#" onsubmit="alert('Pretend-subscribed — replace with Mailchimp/Netlify form');return false;">
+            <input name="email" type="email" placeholder="you@inbox.com" required style="width:100%;padding:.6rem;border-radius:8px;border:1px solid #eee;margin-bottom:.6rem">
+            <button class="cta-btn" type="submit" style="width:100%">Subscribe</button>
+          </form>
+        </div>
+      </aside>
+    </div>
+
+    <section>
+      <div style="display:flex;justify-content:space-between;align-items:end">
+        <h2 style="margin:0">Recent posts</h2>
+        <div class="subtle">Sorted newest → oldest</div>
+      </div>
+
+      <div class="posts" style="margin-top:1rem">
+        <!-- Post 1 -->
+        <article class="post">
+          <img src="assets/images/hero-soup.jpg" alt="bowl">
+          <div class="post-content">
+            <div class="meta"><time datetime="2025-06-15">Jun 15, 2025</time> · <span class="subtle">7 min read</span></div>
+            <h3><a href="post.html" style="color:inherit;text-decoration:none">Miso sesame shortcut that makes your instant ramen sing</a></h3>
+            <div class="subtle" style="margin-top:.6rem">A small pantry tweak that transforms instant noodles into something restaurant-level.</div>
+          </div>
+        </article>
+
+        <!-- Post 2 -->
+        <article class="post">
+          <img src="assets/images/hero-soup.jpg" alt="bowl">
+          <div class="post-content">
+            <div class="meta"><time datetime="2025-05-03">May 3, 2025</time> · <span class="subtle">5 min read</span></div>
+            <h3><a href="#" style="color:inherit;text-decoration:none">The three broths: what changes and why it matters</a></h3>
+            <div class="subtle" style="margin-top:.6rem">Clear vs. cloudy vs. miso — the short, usable differences for home cooks.</div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <footer class="site-footer">
+      <div>© 2025 Broth & Thread · Built with care · <a href="about.html">About</a></div>
+    </footer>
+
+  </div>
+</body>
+</html>
